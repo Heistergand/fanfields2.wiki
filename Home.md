@@ -6,4 +6,4 @@ If you have no clue what Ingress is, this is not yet for you. It's time to Move.
  
 As an agent, read on.
 
-The script calculates how to link the portals to create the largest tidy set of nested fields. To get an overview, consider to watch the [[review of agent 57Cell]].
+The script calculates how to link the portals to create the largest tidy set of nested fields. To get an overview, consider to watch/read the [[reviews]].
